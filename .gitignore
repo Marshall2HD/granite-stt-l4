@@ -1,0 +1,8 @@
+target/
+/tmp/
+fixtures/
+results/
+*.g5pack
+*.wav
+*.npz
+.DS_Store

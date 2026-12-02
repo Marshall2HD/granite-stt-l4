@@ -1,0 +1,35 @@
+[package]
+name = "granite-stt-l4"
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0"
+description = "Pure-Rust cuda-oxide sm_89 inference and OpenAI-compatible serving engine for ibm-granite/granite-speech-5.0-470m-turboctc"
+
+[workspace]
+
+[[bin]]
+name = "granite-stt-l4"
+path = "src/main.rs"
+
+[dependencies]
+cuda-device = { git = "https://github.com/NVIDIA/cuda-rust.git", rev = "999094fe5" }
+cuda-host = { git = "https://github.com/NVIDIA/cuda-rust.git", rev = "999094fe5" }
+cuda-core = { git = "https://github.com/NVIDIA/cuda-rust.git", rev = "999094fe5" }
+anyhow = "1"
+axum = { version = "0.8", features = ["multipart"] }
+half = "2.4"
+memmap2 = "0.9"
+rayon = "1.10"
+realfft = "3.5"
+rubato = "5.1"
+ryu = "1"
+safetensors = "0.6"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+symphonia = { version = "0.6", features = ["all"] }
+symphonia-core = "0.6"
+symphonia-opus = "0.1"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "net", "time", "signal"] }
+
+[profile.release]
+debug = 1
