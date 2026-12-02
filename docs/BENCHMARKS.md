@@ -1,6 +1,6 @@
 # Verified Benchmarks (`granite-stt-l4`)
 
-Measured on `nyx` NVIDIA L4 (`23,034 MiB` VRAM) with `/workspace/.gpu.lock`, zero Python/PyTorch/C++ runtime dependencies, and **0 B local memory spills across all 24 `sm_89` kernels**.
+Measured on NVIDIA L4 (`23,034 MiB` VRAM), zero Python/PyTorch/C++ runtime dependencies, and **0 B local memory spills across all 24 `sm_89` kernels**.
 
 ## System & Kernel Profile
 - **Weights + Workspace**: `453.4 MiB` + `245.6 MiB` (`699.0 MiB` buffers)

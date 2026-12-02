@@ -83,7 +83,7 @@ GPU Scheduler Thread (Single GPU owner, zero Python/C++)
    - Full 205-clip `asr_shootout_20261129` suite + `de/pt/it` clips (all 7 languages).
    - Golden tensor fixtures (`mel`, `layer0`, `layer7_selfcond`, `final_hidden`, `logits`, `tokens`).
    - Ablate `FP8 E4M3`, `W4A8 FFN`, `W4A8 + pointwise/out_mid`, `Quantized Attn`, `2:4 sparse` across ALL regimes and durations.
-2. **Rust Engine Parity & Speed Gates (`nyx` L4 under `/workspace/.gpu.lock`):**
+2. **Rust Engine Parity & Speed Gates (NVIDIA L4):**
    - `0 B local` spills across all `cuda-oxide` kernels.
    - Determinism: `1.0` token/text agreement fresh vs dirtied across non-aligned lengths.
    - Accuracy: match BF16 WER across all 7 languages, `clean_en`, `noisy_en`, `ami_overlap`, `youtube_messy`, `jargon_en`, `longform_1h`, and `0/12` on `nonspeech_trap`.
